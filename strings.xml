@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Arabic with Ahmed</string>
+    <string name="subtitle_lexicon">معجم العربية والأمهرية • የአረብኛ እና የአማርኛ መዝገበ ቃላት</string>
+    <string name="search_hint_ar_to_am">ابحث بالعربية… / በአረብኛ ይፈልጉ…</string>
+    <string name="search_hint_am_to_ar">ابحث بالأمهرية… / በአማርኛ ይፈልጉ…</string>
+    <string name="search_hint_both">ابحث بالعربية أو الأمهرية… / በአረብኛ ወይም በአማርኛ ይፈልጉ…</string>
+    <string name="mode_both">الكل • ሁሉም</string>
+    <string name="mode_ar_to_am">عربي ← أمهرية</string>
+    <string name="mode_am_to_ar">አማርኛ ← አረብኛ</string>
+    <string name="nav_dictionary">المعجم • መዝገበ ቃላት</string>
+    <string name="nav_saved">المحفوظات • የተቀመጡ</string>
+    <string name="nav_batches">الدفعات • ጥቅሎች</string>
+    <string name="action_clear_search">مسح البحث</string>
+    <string name="action_save_word">حفظ الكلمة</string>
+    <string name="action_unsave_word">إزالة من المحفوظات</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_export_batch">تصدير JSON • JSON አውርድ</string>
+    <string name="action_export_index">تصدير الفهرس • መረጃ ጠቋሚ</string>
+    <string name="label_example">مثال • ምሳሌ</string>
+    <string name="label_pos">القسم • ክፍል</string>
+    <string name="label_field">المجال • መስክ</string>
+    <string name="label_batch">الدفعة • ጥቅል</string>
+    <string name="empty_search_title">لا توجد نتائج مطابقة</string>
+    <string name="empty_search_subtitle">የሚመሳሰል ቃል አልተገኘም። ሌላ ቃል ይሞክሩ።</string>
+    <string name="empty_saved_title">لا توجد كلمات محفوظة بعد</string>
+    <string name="empty_saved_subtitle">ገና የተቀመጡ ቃላት የሉም። በማንኛውም ቃል ላይ የዕልባት ምልክቱን ይጫኑ።</string>
+</resources>

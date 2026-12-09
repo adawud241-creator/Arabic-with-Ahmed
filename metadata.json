@@ -1,0 +1,6 @@
+{
+  "name": "Arabic with Ahmed",
+  "description": "Offline Modern Standard Arabic and Amharic bidirectional dictionary with example sentences and downloadable UTF-8 JSON batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
